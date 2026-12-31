@@ -1,17 +1,18 @@
 # jl2ml.github.io
 
-Academic website for Jiayi Li, published with GitHub Pages.
+Academic website of Jiayi Li, published with GitHub Pages from the `main` branch.
 
-The site is intentionally dependency-free: each page is plain semantic HTML and shares the styles in `site.css`. To preview locally, run `python3 -m http.server` from the repository root and open the displayed localhost URL.
+The site is plain HTML with no build step and no shared stylesheet. Each page carries a few lines of CSS of its own. To preview, open a page in a browser.
 
-## Content map
+## Pages
 
-- `index.html` — homepage, selected work, and current news
-- `research.html` — research agenda and project context
-- `publications.html` — publication record
-- `teaching.html` — teaching and mentoring
-- `service.html` — talks, organization, and service
-- `bio.html` — reusable short biography and portrait
-- `misc.html` — personal page
+- `index.html`: the home page. One table: a bold label on the left, the lines of that section on the right. Editing notes are at the top of the file.
+- `bio.html`: brief biography for event materials, pronunciation, portrait download.
+- `misc.html`: a little more about me.
+- `404.html`: shown for addresses that do not exist.
+- `research.html`, `publications.html`, `teaching.html`, `service.html`: old addresses. Each one only forwards to the new place.
+- `sitemap.xml`, `robots.txt`: for search engines. Update the dates in `sitemap.xml` when a page changes.
 
-Update dates appear in page footers. The public CV link uses `JiayiLi_CV.pdf`; keep `cv.pdf` as a duplicate for older submitted links, and refresh both files together through mid 2027.
+## CV
+
+The public CV link is `JiayiLi_CV.pdf`. `cv.pdf` is an identical copy kept for older links. Whenever the CV changes, replace both files with the same PDF.

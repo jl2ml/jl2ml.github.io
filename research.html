@@ -1,115 +1,14 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Research | Jiayi Li</title>
-  <meta name="description" content="Jiayi Li's research connects geometry and statistics, learning dynamics, and guarantees through algebraic geometry, singular learning theory, and identifiability.">
-  <link rel="canonical" href="https://jl2ml.github.io/research.html">
-  <meta name="theme-color" content="#fbfaf7">
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="icon" href="favicon.png" type="image/png" sizes="64x64">
-  <link rel="apple-touch-icon" href="apple-touch-icon.png">
-  <link rel="stylesheet" href="site.css?v=20260921">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page moved | Jiayi Li</title>
+<meta http-equiv="refresh" content="0; url=index.html#research">
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://jl2ml.github.io/">
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header">
-    <div class="shell nav-shell">
-      <a class="wordmark" href="index.html" aria-label="Jiayi Li, home"><span class="wordmark-name">Jiayi Li</span><span class="wordmark-mark" aria-hidden="true">∿</span></a>
-      <nav class="site-nav" aria-label="Primary navigation">
-        <a href="index.html">Home</a>
-        <a class="active" href="research.html" aria-current="page">Research</a>
-        <a href="teaching.html">Teaching &amp; mentoring</a>
-        <a href="service.html">Talks &amp; service</a>
-        <a href="JiayiLi_CV.pdf">CV</a>
-      </nav>
-    </div>
-  </header>
-
-  <main id="main" class="research-page">
-    <section class="page-hero shell">
-      <div class="page-title-row">
-        <h1>Research</h1>
-        <div class="research-record-links"><a href="publications.html">Publication list</a><a href="https://scholar.google.com/citations?user=ZD9YWtIAAAAJ&amp;sortby=pubdate">Google Scholar</a></div>
-      </div>
-      <p class="page-lede">A model’s parameter count need not capture its statistical complexity: distinct parameters may describe the same function, and different solutions may fit the data equally well. I study how this geometry shapes learning and what it permits us to infer, using algebraic geometry, singular learning theory, and algebraic statistics.</p>
-      <nav class="page-actions research-theme-nav" aria-label="Research themes">
-        <a href="#structure">Geometry &amp; statistics</a><span class="research-theme-step"><span aria-hidden="true">→</span><a href="#dynamics">Learning</a></span><span class="research-theme-step"><span aria-hidden="true">→</span><a href="#guarantees">Guarantees</a></span>
-      </nav>
-    </section>
-
-    <section class="theme-section section-pad" id="structure" aria-labelledby="structure-heading">
-      <div class="shell theme-layout">
-        <div class="theme-sticky">
-          <h2 id="structure-heading">Geometry &amp; statistics</h2>
-          <p class="theme-question">What does a model’s structure make possible?</p>
-          <p>Before asking how a model learns, I characterize the functions it can represent and the information its representations retain.</p>
-        </div>
-        <div class="project-stack">
-          <article class="project-card">
-            <p class="rule-label">Algebraic Statistics · 2024</p>
-            <h3>Geometry of polynomial neural networks</h3>
-            <p>For polynomial networks with monomial activations, we study the geometry of representable functions, with explicit semialgebraic descriptions for selected architectures. We obtain dimension results that quantify expressivity and study the learning degree, an algebraic measure of training complexity. Computations and experiments accompany the geometric analysis.</p>
-            <p class="project-collaborators">With Kaie Kubjas and Maximilian Wiesmann</p>
-            <p class="project-meta"><a href="https://arxiv.org/abs/2402.00949">Paper</a><a href="https://mathrepo.mis.mpg.de/PolynomialNeuralNetworks/">Code &amp; computations</a></p>
-          </article>
-          <article class="project-card">
-            <p class="rule-label">Transactions on Machine Learning Research · 2024</p>
-            <h3>Pull-back geometry of persistent homology encodings</h3>
-            <p>Which changes in a dataset does a topological representation detect? We use the pull-back metric induced by an encoding to measure its sensitivity to input perturbations. This lets us examine which features it captures and compare encoding choices before training a downstream model.</p>
-            <p class="project-collaborators">With Shuang Liang, Renata Turkeš, Nina Otter, and Guido Montúfar</p>
-            <p class="project-meta"><a href="https://openreview.net/forum?id=7yswRA8zzw">Paper</a><a href="https://github.com/shuangliang15/pullback-geometry-persistent-homology">Code &amp; data</a></p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="theme-section section-pad" id="dynamics" aria-labelledby="dynamics-heading">
-      <div class="shell theme-layout">
-        <div class="theme-sticky">
-          <h2 id="dynamics-heading">Learning</h2>
-          <p class="theme-question">How does this structure influence what is learned?</p>
-          <p>Within a model’s function space, solutions with similar training error can have different statistical complexity. Singular learning theory relates their local geometry to Bayesian learning and generalization.</p>
-        </div>
-        <div class="project-stack">
-          <article class="project-card">
-            <p class="rule-label">Preprint · 2026</p>
-            <h3>A basin-selection perspective on grokking</h3>
-            <p>Grokking is the delayed onset of generalization after a network has fit its training data. In shallow quadratic networks, we derive formulas for the local learning coefficient in both lazy and feature-learning regimes. These describe the statistical preference among competing solution basins; the timing of a transition also depends on optimization dynamics.</p>
-            <p>In experiments, estimates of the learning coefficient track the onset of generalization, connecting the geometric analysis to quantities measurable during training.</p>
-            <p class="project-collaborators">With Ben Cullen, Sergio Estan-Ruiz, and Riya Danait, from a project I mentored at LOGML 2025</p>
-            <p class="project-meta"><a href="https://arxiv.org/abs/2603.01192">Paper</a></p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="theme-section section-pad" id="guarantees" aria-labelledby="guarantees-heading">
-      <div class="shell theme-layout">
-        <div class="theme-sticky">
-          <h2 id="guarantees-heading">Guarantees</h2>
-          <p class="theme-question">What can the data identify?</p>
-          <p>A good fit alone does not establish that a model’s parameters are recoverable. Identifiability asks which conclusions the observations support, and under what assumptions.</p>
-        </div>
-        <div class="project-stack">
-          <article class="project-card">
-            <p class="rule-label">Preprint · 2026</p>
-            <h3>Identifiability in graphical discrete Lyapunov models</h3>
-            <p>We study parameter recovery from the steady-state distribution of a graphical dynamical model. With non-Gaussian noise, higher-order cumulants provide information beyond covariance.</p>
-            <p>We establish generic identifiability for directed acyclic graphs with a self-loop at every vertex, and local identifiability for directed graphs with self-loops at every vertex and no isolated vertices.</p>
-            <p class="project-collaborators">With Cecilie Olesen Recke, Sarah Lumpp, Nataliia Kushnerchuk, Janike Oldekop, Jane Ivy Coons, and Elina Robeva</p>
-            <p class="project-meta"><a href="https://arxiv.org/abs/2601.21818">Paper</a></p>
-          </article>
-          <div class="research-direction">
-            <h3>Ongoing: parameter decomposition</h3>
-            <p>Parameter decomposition methods explain a trained network by writing its parameters as a sum of pieces, each important on some inputs, such that removing the unimportant pieces leaves the output unchanged. I am studying what such a decomposition can promise: when the number of pieces is bounded in terms of the model’s local geometry, when an optimal decomposition with finitely many pieces exists, and when it does not. This is my project as an <a href="https://www.iliad.ac/fellowship">ILIAD Fellow</a> in applied mathematics for AI alignment.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer"><div class="shell footer-grid"><div><p class="footer-name">Jiayi Li</p><p>Geometry and statistics of learning.</p></div><div class="footer-links"><a href="mailto:jiayi.li.math@gmail.com">Email</a><a href="https://scholar.google.com/citations?user=ZD9YWtIAAAAJ&amp;sortby=pubdate">Scholar</a><a href="https://github.com/jl2ml">GitHub</a><a href="JiayiLi_CV.pdf">CV</a><a href="https://orcid.org/0000-0001-5132-7896">ORCID</a></div><p class="footer-meta">Last updated October 2026</p></div></footer>
+<p>This page has moved. Continue to <a href="index.html#research">Jiayi Li's home page</a>.</p>
 </body>
 </html>
